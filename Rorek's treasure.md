@@ -1,0 +1,1 @@
+An ancient treasure thats under the church [[Temple of the Golden Lord]]

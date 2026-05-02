@@ -1,0 +1,1 @@
+[[Scerpiko]] doesnt really know anything about gith society despite being gith
